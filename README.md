@@ -92,6 +92,7 @@ Many projects shuffle every data window into train and test, which lets a model 
 ## Results
 
 ```mermaid
+%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#2ea44f"}}}}%%
 xychart-beta horizontal
     title "Accuracy on people the model never saw (%)"
     x-axis ["Always guess calm", "Decision tree", "KNN", "Logistic regression", "Random forest", "Gradient boosting", "Extra trees"]
@@ -114,6 +115,7 @@ Only about 30% of the time is stress, so "always guess calm" already gets 70%. T
 ### How it does for each person
 
 ```mermaid
+%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#2ea44f"}}}}%%
 xychart-beta
     title "Extra Trees accuracy for each held-out person (%)"
     x-axis ["S2", "S3", "S4", "S5", "S6", "S7", "S8", "S9", "S10", "S11", "S13", "S14", "S15", "S16", "S17"]
