@@ -1,0 +1,33 @@
+{'Country': 0, 'Age': 0, 'Gender': 0, 'Exercise Level': 0, 'Diet Type': 0, 'Sleep Hours': 0, 'Stress Level': 0, 'Mental Health Condition': 595, 'Work Hours per Week': 0, 'Screen Time per Day (Hours)': 0, 'Social Interaction Score': 0, 'Happiness Score': 0}
+Stress Level
+Low         1008
+High        1002
+Moderate     990
+Name: count, dtype: int64
+Sleep Hours kruskal p=0.629
+ex kruskal p=0.159
+Work Hours per Week kruskal p=0.283
+Screen Time per Day (Hours) kruskal p=0.405
+Age kruskal p=0.550
+Country chi2 p=0.923
+Gender chi2 p=0.378
+Diet Type chi2 p=0.446
+Mental Health Condition chi2 p=0.569
+Exercise Level chi2 p=0.262
+== 5 features
+majority  acc=0.666 auc=0.500
+DT d5     acc=0.664 auc=0.517
+KNN5      acc=0.604 auc=0.527
+LogReg    acc=0.666 auc=0.502
+RF        acc=0.639 auc=0.524
+HGB       acc=0.613 auc=0.509
+perm test LR auc 0.502 p 0.428
+== all features
+majority  acc=0.666 auc=0.500
+DT d5     acc=0.653 auc=0.516
+KNN5      acc=0.582 auc=0.480
+LogReg    acc=0.666 auc=0.492
+RF        acc=0.661 auc=0.537
+HGB       acc=0.621 auc=0.533
+perm test LR auc 0.492 p 0.667
+3-class RF acc 0.333 majority 0.336
