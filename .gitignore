@@ -1,0 +1,4 @@
+results/wesad_features.csv
+__pycache__/
+*.pkl
+WESAD/
